@@ -1,4 +1,4 @@
-#LEET 1470
+#LEETCODE 1470
 
 class Solution {
 public:
